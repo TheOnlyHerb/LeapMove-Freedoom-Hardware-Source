@@ -1,0 +1,47 @@
+#include <stdint.h>
+#include "doomgeneric.h"
+
+/*
+ * LeapMove Doomgeneric platform backend.
+ *
+ * Initial compile-only implementation.
+ * Hardware interfaces will replace these stubs as we identify them.
+ */
+
+void DG_Init(void)
+{
+    /* Display initialization will go here. */
+}
+
+void DG_DrawFrame(void)
+{
+    /* Framebuffer presentation will go here. */
+}
+
+void DG_SleepMs(uint32_t ms)
+{
+    /* Timer/delay implementation will go here. */
+    (void) ms;
+}
+
+uint32_t DG_GetTicksMs(void)
+{
+    /* Replace with a real firmware timer. */
+    return 0;
+}
+
+int DG_GetKey(int *pressed, unsigned char *key)
+{
+    if (pressed != 0)
+        *pressed = 0;
+
+    if (key != 0)
+        *key = 0;
+
+    return 0;
+}
+
+void DG_SetWindowTitle(const char *title)
+{
+    (void) title;
+}
